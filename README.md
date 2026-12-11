@@ -107,12 +107,6 @@ El proyecto también contiene una pantalla `HomeActivity.java` adicional.
 4. Seleccionar un emulador o un teléfono Android.
 5. Ejecutar `MainActivity` y recorrer los ejercicios desde la botonera principal.
 
-## Evidencias de ejecución
-
-Las capturas deben incorporarse a una carpeta `evidencias/` del repositorio y mostrar: perfil, noticia, formulario, notificaciones y calculadora. **El ZIP analizado no incluye capturas del emulador**, por lo que este apartado queda pendiente de completarse con evidencias reales.
-
-También conviene adjuntar dos pruebas comparativas: pesos de los botones en el perfil y comportamiento del formulario al cambiar la orientación.
-
 ## Aprendizajes y recomendaciones
 
 El taller permitió practicar cinco estrategias de distribución: secuencial, relativa, por restricciones, por capas y por cuadrícula. La separación entre los archivos XML y las clases Java hace más fácil identificar qué parte corresponde al diseño y cuál a las interacciones.
