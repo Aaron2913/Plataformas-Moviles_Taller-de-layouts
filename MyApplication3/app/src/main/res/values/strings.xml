@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Application 3</string>
+    <string name="title_main">ANDROID STUDIO</string>
+    <string name="subtitle_taller">TALLER DE LAYOUTS EN ANDROID</string>
+
+    <string name="btn_home">Navegar ventana (HOME)</string>
+    <string name="btn_ex1">Ejercicio 1 – LinearLayout (Perfil)</string>
+    <string name="btn_ex2">Ejercicio 2 – RelativeLayout (Noticias)</string>
+    <string name="btn_ex3">Ejercicio 3 – ConstraintLayout (Login)</string>
+    <string name="btn_ex4">Ejercicio 4 – FrameLayout (Imagen y texto)</string>
+    <string name="btn_ex5">Ejercicio 5 – GridLayout (Calculadora)</string>
+
+    <string name="desc_home">Inicio</string>
+    <string name="desc_mail">Correo</string>
+    <string name="desc_settings">Configuración</string>
+</resources>

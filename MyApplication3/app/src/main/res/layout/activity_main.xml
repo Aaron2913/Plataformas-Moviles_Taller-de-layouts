@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Título principal -->
+        <TextView
+            android:id="@+id/tvTitleMain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="@string/title_main"
+            android:textColor="@color/title_blue"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- Contenedor horizontal para los tres iconos superiores -->
+        <LinearLayout
+            android:id="@+id/layoutIcons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:id="@+id/imgHome"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/desc_home"
+                android:src="@drawable/ic_home"
+                app:tint="@color/title_blue" />
+
+            <ImageView
+                android:id="@+id/imgMail"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/desc_mail"
+                android:src="@drawable/ic_mail"
+                app:tint="@color/title_blue" />
+
+            <ImageView
+                android:id="@+id/imgSettings"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/desc_settings"
+                android:src="@drawable/ic_settings"
+                app:tint="@color/title_blue" />
+
+        </LinearLayout>
+
+        <!-- Botón 1: Navegar ventana (HOME) -->
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/button_blue"
+            android:gravity="center"
+            android:text="@string/btn_home"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp" />
+
+        <!-- Subtítulo entre HOME y los ejercicios -->
+        <TextView
+            android:id="@+id/tvSubtitleTaller"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="@string/subtitle_taller"
+            android:textColor="@color/title_blue"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Botón 2: Ejercicio 1 – LinearLayout (Perfil) -->
+        <Button
+            android:id="@+id/btnEx1"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/button_blue"
+            android:gravity="center"
+            android:text="@string/btn_ex1"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp" />
+
+        <!-- Botón 3: Ejercicio 2 – RelativeLayout (Noticias) -->
+        <Button
+            android:id="@+id/btnEx2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/button_blue"
+            android:gravity="center"
+            android:text="@string/btn_ex2"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp" />
+
+        <!-- Botón 4: Ejercicio 3 – ConstraintLayout (Login) -->
+        <Button
+            android:id="@+id/btnEx3"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/button_blue"
+            android:gravity="center"
+            android:text="@string/btn_ex3"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp" />
+
+        <!-- Botón 5: Ejercicio 4 – FrameLayout (Imagen y texto) -->
+        <Button
+            android:id="@+id/btnEx4"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/button_blue"
+            android:gravity="center"
+            android:text="@string/btn_ex4"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp" />
+
+        <!-- Botón 6: Ejercicio 5 – GridLayout (Calculadora) -->
+        <Button
+            android:id="@+id/btnEx5"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/button_blue"
+            android:gravity="center"
+            android:text="@string/btn_ex5"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

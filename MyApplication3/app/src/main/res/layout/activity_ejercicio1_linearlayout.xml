@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F8F9FA"
+    tools:context=".Ejercicio1Activity">
+
+    <!-- Fotografía de Perfil -->
+    <ImageView
+        android:id="@+id/imgProfile"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="Fotografía de Perfil"
+        android:src="@drawable/ic_profile" />
+
+    <!-- Nombre completo -->
+    <TextView
+        android:id="@+id/tvProfileName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aaron Robles"
+        android:textColor="#212121"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Carrera profesional -->
+    <TextView
+        android:id="@+id/tvProfileCareer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Ingeniería en Sistemas Computacionales"
+        android:textColor="#757575"
+        android:textSize="15sp" />
+
+    <!-- Biografía con restricción maxLines de 3 líneas -->
+    <TextView
+        android:id="@+id/tvProfileBio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:padding="12dp"
+        android:background="@drawable/card_background"
+        android:text="Estudiante apasionado por la programación móvil, la inteligencia artificial y el desarrollo de software seguro. Actualmente cursando el taller práctico de Layouts en Android Studio con Java y XML para dominar el diseño de interfaces nativas en Android."
+        android:textColor="#424242"
+        android:textSize="14sp" />
+
+    <!-- Contenedor horizontal de Botones -->
+    <LinearLayout
+        android:id="@+id/buttonContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Botón 1 -->
+        <Button
+            android:id="@+id/btnAction1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:text="Mensaje" />
+
+        <!-- Botón 2 (Ejemplo probado con weight 1 o 2) -->
+        <Button
+            android:id="@+id/btnAction2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:text="Seguir" />
+
+        <!-- Botón 3: Compartir (Solicitado en el ejercicio) -->
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="Compartir" />
+    </LinearLayout>
+
+    <!-- Botón Regresar -->
+    <Button
+        android:id="@+id/btnRegresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#757575"
+        android:text="Regresar"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

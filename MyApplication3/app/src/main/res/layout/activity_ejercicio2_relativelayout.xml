@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F0F2F5"
+    tools:context=".Ejercicio2Activity">
+
+    <RelativeLayout
+        android:id="@+id/cardNewsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:padding="16dp"
+        android:background="@drawable/card_background">
+
+        <ImageView
+            android:id="@+id/imgNoticia"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginRight="12dp"
+            android:layout_marginEnd="12dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Imagen Noticia"
+            android:src="@drawable/ic_news" />
+
+        <TextView
+            android:id="@+id/tvTituloNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/imgNoticia"
+            android:layout_toEndOf="@id/imgNoticia"
+            android:layout_alignTop="@id/imgNoticia"
+            android:text="Nuevos avances en IA y Android"
+            android:textColor="#1A237E"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFechaNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTituloNoticia"
+            android:layout_toRightOf="@id/imgNoticia"
+            android:layout_toEndOf="@id/imgNoticia"
+            android:layout_marginTop="6dp"
+            android:text="Publicado: 24 de Mayo de 2026"
+            android:textColor="#757575"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvAutorNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvFechaNoticia"
+            android:layout_toRightOf="@id/imgNoticia"
+            android:layout_toEndOf="@id/imgNoticia"
+            android:layout_marginTop="4dp"
+            android:text="Por: Carlos Salas (Redacción)"
+            android:textColor="#00796B"
+            android:textSize="12sp"
+            android:textStyle="italic" />
+
+        <Button
+            android:id="@+id/btnLeerMas"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_alignBottom="@id/imgNoticia"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:backgroundTint="#3F51B5"
+            android:text="Leer más"
+            android:textSize="12sp" />
+
+    </RelativeLayout>
+
+    <Button
+        android:id="@+id/btnRegresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/cardNewsContainer"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#757575"
+        android:text="Regresar"
+        android:textColor="#FFFFFF" />
+
+</RelativeLayout>

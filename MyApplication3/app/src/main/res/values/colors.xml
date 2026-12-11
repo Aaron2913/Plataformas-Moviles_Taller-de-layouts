@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores solicitados para MainActivity -->
+    <color name="title_blue">#1565C0</color>
+    <color name="button_blue">#1976D2</color>
+
+    <!-- Colores de los ejercicios -->
+    <color name="color_ejercicio1">#2196F3</color>
+    <color name="color_ejercicio2">#00ACC1</color>
+    <color name="color_ejercicio3">#8E24AA</color>
+    <color name="color_ejercicio4">#FF9800</color>
+    <color name="color_ejercicio5">#4CAF50</color>
+</resources>

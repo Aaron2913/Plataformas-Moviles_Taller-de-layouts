@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FAFAFA"
+    tools:context=".Ejercicio4Activity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ejercicio 4: FrameLayout"
+        android:textColor="#212121"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Parte 1: Ícono de Notificación con Insignia (Badge) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ejemplo 1: Ícono con Badge (Esquina inferior derecha)"
+        android:textColor="#757575"
+        android:textSize="14sp"
+        android:layout_marginBottom="12dp" />
+
+    <FrameLayout
+        android:id="@+id/frameNotificationBadge"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginBottom="36dp"
+        android:padding="8dp">
+
+        <!-- Vista 1 (Fondo): Ícono principal de campana -->
+        <ImageView
+            android:id="@+id/imgBellIcon"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:contentDescription="Ícono de Campana"
+            android:src="@drawable/ic_bell" />
+
+        <!-- Vista 2 (Superpuesta): Insignia de notificación superpuesta en la esquina inferior derecha -->
+        <TextView
+            android:id="@+id/tvNotificationBadge"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="bottom|end"
+            android:background="@drawable/badge_background"
+            android:gravity="center"
+            android:text="3"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <!-- Parte 2: Segundo Ejemplo (Imagen de Fondo con Texto Centrado encima) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ejemplo 2: Imagen de Fondo con Texto Centrado Encima"
+        android:textColor="#757575"
+        android:textSize="14sp"
+        android:layout_marginBottom="12dp" />
+
+    <FrameLayout
+        android:id="@+id/frameCardWithText"
+        android:layout_width="match_parent"
+        android:layout_height="180dp">
+
+        <!-- Vista 1 (Fondo): Imagen / Degradado de Fondo -->
+        <View
+            android:id="@+id/vBackgroundImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_image_sample" />
+
+        <!-- Capa de oscurecimiento semi-transparente opcional para legibilidad -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#40000000" />
+
+        <!-- Vista 2 (Superpuesta): Texto Centrado sobre la Imagen -->
+        <TextView
+            android:id="@+id/tvOverlayText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="¡BIENVENIDO A ANDROID!"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4" />
+
+    </FrameLayout>
+
+    <!-- Botón Regresar -->
+    <Button
+        android:id="@+id/btnRegresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#757575"
+        android:text="Regresar"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
