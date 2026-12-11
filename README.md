@@ -121,4 +121,29 @@ Como mejoras futuras se recomienda probar varias resoluciones, extraer textos vi
 
 ---
 
-**Trabajo académico — Android Studio | Java + XML**
+**Evidencias**
+
+Ejercicio 1
+
+<img width="229" height="497" alt="image" src="https://github.com/user-attachments/assets/aefe86ce-0f13-482b-89f8-6a4168cfc8cb" />
+
+Ejercicio 2
+
+<img width="235" height="508" alt="image" src="https://github.com/user-attachments/assets/bdaf7a40-bc54-4424-832a-0c6f9590d99b" />
+
+Ejercicio 3
+
+<img width="237" height="516" alt="image" src="https://github.com/user-attachments/assets/dbf394f3-cef8-4524-9fdf-17f88e5f4937" />
+
+Ejercicio 4
+
+<img width="247" height="521" alt="image" src="https://github.com/user-attachments/assets/b4da0d45-ad82-4a79-abbb-4dd1680564ad" />
+
+Ejercicio 5
+
+<img width="250" height="518" alt="image" src="https://github.com/user-attachments/assets/a94ad97c-9043-4064-9d92-2aed42c0d6ef" />
+
+
+
+
+
